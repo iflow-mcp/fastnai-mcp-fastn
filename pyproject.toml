@@ -1,5 +1,5 @@
 [project]
-name = "fastn"
+name = "iflow-mcp_fastnai_fastn"
 version = "0.1.0"
 description = "A simple MCP fastn server"
 readme = "README.md"
@@ -17,5 +17,4 @@ build-backend = "hatchling.build"
 packages = ["."]
 
 [project.scripts]
-fastn = "fastn:main"
-
+fastn = "fastn-server:main"
